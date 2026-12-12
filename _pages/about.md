@@ -52,7 +52,7 @@ China's Commuting-Based Metropolitan Areas
 
     <div class="home-news__item">
       <div class="home-news__date">Jul 2026</div>
-      <div>New version of <a href="[https://www.dropbox.com/scl/fi/xfh9vcpua5uhdoy158y4n/Crowding.pdf?rlkey=jpmi1pd6be4ukl4mus9sscsk3&dl=0](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7809999)"><em>Crowding</em></a></div>
+      <div>New version of <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7809999"><em>Crowding</em></a></div>
     </div>
   </aside>
 
